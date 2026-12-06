@@ -6,7 +6,7 @@ class RequestHandler(BaseHTTPRequestHandler):
         if self.path in ("/", "/api"):
             data = {
                 "Nombre": "Luis Mario Ramírez Chiquival",
-                "Cancion_fav": "Wonderwall de Oasis",
+                "album_fav": "DTMF de Bad Bunny",
                 "version": "1.0.0"
             }
             body = json.dumps(data).encode('utf-8')
